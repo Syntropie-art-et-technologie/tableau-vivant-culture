@@ -1,0 +1,1 @@
+# Bibliothèque standard Python 3.10+ ; pyarrow optionnel pour l export Parquet.
