@@ -62,6 +62,6 @@ DIVIDE (
 Actualisation planifiée des exports (passerelle Power BI), pipelines de
 données à grande échelle (PySpark, Databricks, Snowflake), alertes sur
 seuils de qualité, publication et gouvernance des jeux de données :
-la couche que Brendon Lucas Pereira da Silva construit dans le cadre du
-service contracté — ses tableaux de bord Power BI de production et ses
-pipelines de données en sont la pratique quotidienne.
+la couche d'industrialisation construite dans le cadre du service
+contracté — tableaux de bord Power BI de production et pipelines de
+données à grande échelle.

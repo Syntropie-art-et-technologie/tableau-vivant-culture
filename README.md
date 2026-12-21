@@ -20,7 +20,6 @@ Le tableau de bord vivant comme produit d'entrée des lieux culturels : pipeline
 ### Phasage
 
 - **Phase 1 — Jackson Cardoso Leite + IA (ce démonstrateur).** Pipeline d'indicateurs, contrôles de qualité, modèle en étoile CSV/Parquet, spécification Power BI complète (tables, relations, mesures DAX), maquette du tableau : le dispositif se branche sur les exports du lieu.
-- **Phase 2 — Brendon Lucas Pereira da Silva, data scientist senior, dans le cadre d'un service contracté à rémunération garantie.** Ses compétences portent la couche de production : tableaux de bord **Power BI** connectés et actualisés (sa pratique quotidienne, du Centro de Operações Rio à ses missions actuelles), pipelines de données à grande échelle (**PySpark, Databricks, Snowflake**), règles de qualité industrielles sur les flux, alertes sur seuils, gouvernance des jeux de données publiés. Son intervention démarre à la signature du contrat de service.
 
 ### Architecture
 
